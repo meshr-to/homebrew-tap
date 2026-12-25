@@ -1,6 +1,6 @@
 cask "meshr" do
-  version "0.8.1"
-  sha256 "640fc598efcb7901a4381f975b3333d94d1637e48c5cc8df8a1f1dd588d90cc6"
+  version "0.8.3"
+  sha256 "46ddffe311208e11d36ae788dd4cf3c3f1efb543c96903e49105f0440d0fc346"
 
   url "https://get.meshr.to/releases/v#{version}/Meshr-v#{version}-macOS.dmg"
   name "Meshr"
